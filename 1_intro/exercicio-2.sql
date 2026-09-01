@@ -1,3 +1,3 @@
-CREATE DATABASE teste_tipo_dados;
 USE teste_tipo_dados;
-CREATE TABLE produtos(nome VARCHAR(50), sku CHAR(5), informacoes MEDIUMTEXT);
+INSERT INTO produtos (nome, sku, informacoes) VALUES ("Playstation 5", "PS5XY", "É um console de ultima geração fabricado pela Sony");
+SELECT * FROM produtos;
